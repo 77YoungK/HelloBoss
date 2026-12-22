@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640">
+<rect width="960" height="640" fill="#a9d9f2"/>
+<text x="36" y="52" font-size="26" fill="#173a52" font-weight="bold" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">猎聘 · 工作台（脱敏示意）</text>
+<text x="36" y="82" font-size="14" fill="#4a7191" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">新建空间 · 台账为空 · 只投企业职位</text>
+<rect x="36" y="104" width="208" height="104" rx="14" fill="#e8f6fe" stroke="#7cc0e8" stroke-width="1.5"/>
+<text x="56" y="140" font-size="15" fill="#4a7191" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">浏览</text>
+<text x="56" y="186" font-size="36" fill="#2f8fd0" font-weight="bold" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">0</text>
+<rect x="264" y="104" width="208" height="104" rx="14" fill="#e8f6fe" stroke="#7cc0e8" stroke-width="1.5"/>
+<text x="284" y="140" font-size="15" fill="#4a7191" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">投递</text>
+<text x="284" y="186" font-size="36" fill="#2f8fd0" font-weight="bold" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">0</text>
+<rect x="492" y="104" width="208" height="104" rx="14" fill="#e8f6fe" stroke="#7cc0e8" stroke-width="1.5"/>
+<text x="512" y="140" font-size="15" fill="#4a7191" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">过滤</text>
+<text x="512" y="186" font-size="36" fill="#2f8fd0" font-weight="bold" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">0</text>
+<rect x="720" y="104" width="208" height="104" rx="14" fill="#e8f6fe" stroke="#7cc0e8" stroke-width="1.5"/>
+<text x="740" y="140" font-size="15" fill="#4a7191" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">重复</text>
+<text x="740" y="186" font-size="36" fill="#2f8fd0" font-weight="bold" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">0</text>
+<rect x="36" y="232" width="436" height="248" rx="14" fill="#e8f6fe" stroke="#7cc0e8" stroke-width="1.5"/>
+<text x="60" y="268" font-size="17" fill="#173a52" font-weight="bold" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">筛选配置</text>
+<text x="60" y="302" font-size="14" fill="#4a7191" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">职位类型</text>
+<text x="230" y="302" font-size="14" fill="#173a52" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">企业职位（固定）</text>
+<text x="60" y="332" font-size="14" fill="#4a7191" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">城市</text>
+<text x="230" y="332" font-size="14" fill="#173a52" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">北京</text>
+<text x="60" y="362" font-size="14" fill="#4a7191" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">薪资年薪档</text>
+<text x="230" y="362" font-size="14" fill="#173a52" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">不限 · 逐条按月薪把关</text>
+<text x="60" y="392" font-size="14" fill="#4a7191" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">经验 / 学历</text>
+<text x="230" y="392" font-size="14" fill="#173a52" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">不限</text>
+<text x="60" y="422" font-size="14" fill="#4a7191" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">企业性质 / 规模</text>
+<text x="230" y="422" font-size="14" fill="#173a52" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">不限</text>
+<text x="60" y="452" font-size="14" fill="#4a7191" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">融资 / 招聘者活跃</text>
+<text x="230" y="452" font-size="14" fill="#173a52" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">不限</text>
+<rect x="488" y="232" width="436" height="248" rx="14" fill="#e8f6fe" stroke="#7cc0e8" stroke-width="1.5"/>
+<text x="512" y="268" font-size="17" fill="#173a52" font-weight="bold" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">投递逻辑</text>
+<text x="512" y="302" font-size="14" fill="#173a52" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">关键词三段循环：AI产品经理 →</text>
+<text x="512" y="332" font-size="14" fill="#173a52" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">产品经理 → 网络安全</text>
+<text x="512" y="362" font-size="14" fill="#173a52" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">查重两条途径都过才点聊一聊</text>
+<text x="512" y="392" font-size="14" fill="#173a52" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">自动发打招呼语 + 平台简历</text>
+<text x="512" y="422" font-size="14" fill="#173a52" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">双简历按方向选版</text>
+<text x="512" y="452" font-size="14" fill="#173a52" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">70 分线 · 时间段 9-12 / 14-17</text>
+<rect x="36" y="504" width="888" height="100" rx="14" fill="#e8f6fe" stroke="#7cc0e8" stroke-width="1.5"/>
+<text x="60" y="540" font-size="17" fill="#173a52" font-weight="bold" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">岗位池</text>
+<text x="60" y="576" font-size="14" fill="#4a7191" font-weight="normal" text-anchor="start" font-family="PingFang SC, Microsoft YaHei, sans-serif">暂无记录，首轮待跑</text>
+</svg>
