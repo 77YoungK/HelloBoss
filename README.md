@@ -4,9 +4,11 @@
 
 HelloBoss 是一套运行在 Personal Agent（Muse）之上的双平台求职投递系统：两个独立的智能体空间（Space）分别对接 **Boss直聘** 与 **猎聘**，由 Agent 在浏览器中完成岗位浏览、硬预筛、AI 评分、查重、打招呼与投递，并把每一条处理结果记入台账。用户只负责登录、定规则和看汇总。
 
-![Boss直聘工作台示意](assets/boss-dashboard.svg)
+![Boss直聘工作台](assets/boss-dashboard.svg)
 
-![猎聘工作台示意](assets/liepin-dashboard.svg)
+![猎聘工作台](assets/liepin-dashboard.svg)
+
+![猎聘岗位池](assets/liepin-pool.svg)
 
 > 上图为按真实聚合计数绘制的脱敏示意图：公司、岗位、招聘方等一律为占位符，不含任何个人信息。
 
